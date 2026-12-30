@@ -1,0 +1,854 @@
+/* Shared navigation keeps the admissions link alongside the other tabs. */
+@media (min-width: 1081px) {
+  .mainheader nav {
+    gap: clamp(10px, 1.16vw, 24px);
+  }
+  .mainheader nav > a {
+    font-size: clamp(0.81rem, 1.024vw, 1rem);
+  }
+}
+@media (min-width: 1081px) and (max-width: 1279px) {
+  .mainheader .navwrap {
+    width: 97%;
+    gap: 8px;
+  }
+  .mainheader nav {
+    gap: 0.82vw;
+  }
+  .mainheader nav > a {
+    font-size: 1.12vw;
+  }
+  .mainheader .join {
+    font-size: 0.84rem;
+    padding: 0 11px;
+  }
+  .mainheader .brandname {
+    font-size: 13px;
+  }
+  .mainheader .logo {
+    gap: 6px;
+  }
+  .mainheader .logo img {
+    width: 52px;
+  }
+}
+.desk-invite,
+.helpdesk-assist {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid #cfe2d4;
+  background: #eff7ef;
+  padding: 21px 24px;
+  border-radius: var(--radius);
+}
+.desk-invite {
+  text-decoration: none;
+  margin-top: 18px;
+  color: var(--ink);
+}
+.desk-invite:hover {
+  background: #e6f2e7;
+  color: var(--deep);
+  border-color: #84af8b;
+}
+.desk-invite-icon,
+.helpdesk-emblem {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  color: var(--green);
+  background: #ecf6ee;
+  border-radius: 13px;
+}
+.desk-invite-icon {
+  background: var(--green);
+  color: white;
+  border-radius: 50%;
+}
+.desk-invite p,
+.helpdesk-assist p {
+  margin-top: 4px;
+  font-size: 0.95rem;
+  font-weight: 430;
+  line-height: 1.5;
+}
+.desk-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+  color: var(--green);
+  margin-left: auto;
+  font-size: 0.97rem;
+}
+.admission {
+  --helpdesk-edge: #dce6de;
+  --helpdesk-quiet: #586b60;
+  background: #fcfcf8;
+  min-height: 70vh;
+}
+.helpdesk-hero {
+  text-align: center;
+  background: linear-gradient(112deg, #eff6e9 0%, #f5f9ee 45%, #ecf6f2 100%);
+  border-bottom: 1px solid var(--helpdesk-edge);
+  padding: clamp(34px, 4.2vw, 65px) 0 65px;
+}
+.helpdesk-kicker,
+.helpdesk-link,
+.helpdesk-check,
+.helpdesk-choice,
+.helpdesk-search,
+.helpdesk-campus,
+.helpdesk-tools,
+.helpdesk-heading,
+.helpdesk-result,
+.helpdesk-selected,
+.helpdesk-card-top,
+.helpdesk-person-title,
+.helpdesk-methods a,
+.helpdesk-draft-head,
+.helpdesk-summary,
+.helpdesk-available {
+  display: flex;
+  align-items: center;
+}
+.helpdesk-kicker {
+  justify-content: center;
+  gap: 9px;
+  color: var(--green);
+  font-size: 0.76rem;
+  letter-spacing: 0.145em;
+  text-transform: uppercase;
+  font-weight: 750;
+}
+.helpdesk-hero h1 {
+  font-size: clamp(2.35rem, 4.55vw, 4.1rem);
+  font-weight: 650;
+  margin-top: 10px;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.helpdesk-hero p {
+  max-width: 635px;
+  margin: 13px auto 0;
+  font-size: 1.065rem;
+  line-height: 1.58;
+  text-wrap: pretty;
+  color: #405d4e;
+}
+.helpdesk-body {
+  max-width: 1176px;
+  padding-bottom: 66px;
+  display: flow-root;
+}
+.helpdesk-search {
+  position: relative;
+  margin: -34px auto 0;
+  gap: 13px;
+  max-width: 734px;
+  min-height: 68px;
+  background: white;
+  padding: 8px 8px 8px 21px;
+  border: 1px solid #c7dbcb;
+  border-radius: 17px;
+  color: var(--green);
+  box-shadow:
+    0 3px 6px #143f2c06,
+    0 12px 28px #143f2c0d;
+}
+.helpdesk-search:focus-within {
+  outline: 3px solid #47975636;
+  border-color: #39865a;
+}
+.helpdesk-search > input[type="search"] {
+  appearance: none;
+  outline: none;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font-size: 1.06rem;
+  line-height: 1.3;
+}
+.helpdesk-search input::placeholder {
+  color: #64756d;
+}
+.helpdesk-search input::-webkit-search-cancel-button {
+  display: none;
+}
+.helpdesk-search .btn {
+  min-height: 50px;
+  border-radius: 11px;
+  font-size: 0.975rem;
+}
+.helpdesk-x {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #eff4ed;
+  flex: none;
+}
+.helpdesk-x:hover {
+  background: #e1ede1;
+}
+.helpdesk-list {
+  margin-top: 46px;
+}
+.helpdesk-heading {
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 21px;
+}
+.helpdesk-heading h2,
+.helpdesk-selected h2 {
+  font-size: clamp(1.65rem, 2.4vw, 2.18rem);
+  letter-spacing: -0.034em;
+}
+.helpdesk-heading span {
+  font-size: 0.88rem;
+  color: var(--helpdesk-quiet);
+  font-weight: 520;
+  padding-left: 14px;
+  border-left: 1px solid #c4d4c7;
+}
+.helpdesk-tools,
+.helpdesk-result,
+.helpdesk-draft-head {
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.helpdesk-choice {
+  border: 1px solid var(--helpdesk-edge);
+  width: fit-content;
+  background: #f0f4ef;
+  border-radius: 11px;
+  padding: 4px;
+  gap: 4px;
+  max-width: 100%;
+}
+.helpdesk-choice button {
+  min-height: 36px;
+  font-size: 0.9rem;
+  color: #4d6155;
+  padding: 5px 16px;
+  font-weight: 620;
+  border-radius: 8px;
+}
+.helpdesk-choice button[aria-pressed="true"] {
+  color: white;
+  background: var(--green);
+  box-shadow: 0 2px 5px #16432c15;
+}
+.helpdesk-choice button:hover:not([aria-pressed="true"]) {
+  background: #e1ebde;
+  color: var(--deep);
+}
+.helpdesk-check {
+  cursor: pointer;
+  user-select: none;
+  gap: 9px;
+  min-height: 37px;
+  font-size: 0.91rem;
+  font-weight: 550;
+  color: #405c50;
+}
+.helpdesk-check input[type="checkbox"] {
+  margin: 0;
+}
+.helpdesk-campus-grid,
+.helpdesk-cards {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 22px;
+}
+.helpdesk-campus {
+  gap: 15px;
+  text-align: left;
+  min-width: 0;
+  min-height: 120px;
+  padding: 21px 18px;
+  border-radius: 15px;
+  border: 1px solid var(--helpdesk-edge);
+  background: white;
+  box-shadow: 0 3px 5px #15382503;
+}
+.helpdesk-campus:hover,
+.helpdesk-campus:focus-visible {
+  border-color: #86b095;
+  box-shadow: 0 6px 16px #1748260c;
+  transform: translateY(-2px);
+}
+.helpdesk-campus.medical .helpdesk-emblem {
+  background: #e9f4f5;
+  color: #187478;
+}
+.helpdesk-next {
+  margin-left: auto;
+  color: #668879;
+}
+.helpdesk-campus:hover .helpdesk-next {
+  color: var(--green);
+}
+.helpdesk-tile {
+  min-width: 0;
+}
+.helpdesk-tile strong {
+  display: block;
+  font-size: 1.01rem;
+  line-height: 1.35;
+  letter-spacing: -0.017em;
+  font-weight: 680;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.helpdesk-tile small {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-top: 8px;
+  font-size: 0.845rem;
+  color: var(--helpdesk-quiet);
+}
+.helpdesk-tile b {
+  font-size: 0.76rem;
+  letter-spacing: 0.035em;
+  font-weight: 670;
+}
+.helpdesk-tile b::after {
+  content: "";
+  display: inline-block;
+  position: relative;
+  top: 1px;
+  border-right: 1px solid #cfdcd2;
+  height: 0.8rem;
+  margin-left: 10px;
+}
+.helpdesk-available {
+  gap: 6px;
+  font-weight: 600;
+  color: var(--green);
+}
+.helpdesk-available::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #489552;
+  border-radius: 50%;
+}
+.helpdesk-load {
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  margin: 28px auto 0;
+}
+.helpdesk-load .btn,
+.helpdesk-assist .btn {
+  background: white;
+  min-height: 45px;
+  font-size: 0.93rem;
+}
+.helpdesk-assist {
+  justify-content: space-between;
+  margin-top: 42px;
+}
+.helpdesk-assist h3 {
+  font-size: 1.1rem;
+}
+.helpdesk-assist p {
+  max-width: 620px;
+}
+.admission .empty {
+  margin: 24px 0;
+}
+.admission .empty .btn {
+  margin-top: 13px;
+}
+.admission .empty p {
+  margin: 6px auto 12px;
+  max-width: 460px;
+}
+.admission:has(.helpdesk-people) .helpdesk-hero,
+.admission:has(.helpdesk-body > .empty) .helpdesk-hero {
+  padding: 30px 0;
+}
+.admission:has(.helpdesk-people) h1 {
+  font-size: clamp(2rem, 3.2vw, 2.8rem);
+}
+.helpdesk-people .helpdesk-tools {
+  padding: 22px 0;
+}
+.helpdesk-link {
+  font-weight: 660;
+  line-height: 1.3;
+  gap: 7px;
+  font-size: 0.925rem;
+  color: var(--green);
+  min-height: 36px;
+  text-align: left;
+}
+.helpdesk-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.helpdesk-selected {
+  gap: 16px;
+}
+.helpdesk-selected h2:focus {
+  outline: none;
+}
+.helpdesk-selected .helpdesk-emblem {
+  width: 56px;
+  height: 56px;
+}
+.helpdesk-selected p {
+  font-size: 0.95rem;
+  margin-top: 5px;
+}
+.helpdesk-filters {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr auto;
+  align-items: center;
+  gap: 12px;
+  margin: 26px 0 12px;
+}
+.helpdesk-filters select {
+  min-height: 46px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+.helpdesk-filters .helpdesk-check {
+  margin-left: 8px;
+}
+.helpdesk-result {
+  font-weight: 580;
+  min-height: 38px;
+  color: var(--helpdesk-quiet);
+  font-size: 0.92rem;
+}
+.helpdesk-cards {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 12px;
+}
+.helpdesk-card {
+  padding: 20px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid var(--helpdesk-edge);
+  box-shadow: 0 3px 7px #103e2404;
+}
+.helpdesk-card-top {
+  width: 100%;
+  gap: 10px;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.helpdesk-card .avatar,
+.helpdesk-person-title .avatar {
+  width: 62px;
+  height: 62px;
+  font-size: 1.5rem;
+}
+.helpdesk-role {
+  border-radius: 7px;
+  padding: 4px 9px;
+  font-size: 0.8rem;
+  color: var(--green);
+  background: #ebf6e9;
+  font-weight: 660;
+}
+.helpdesk-role.alumni {
+  color: #206774;
+  background: #e7f4f5;
+}
+.helpdesk-card h3,
+.helpdesk-card p,
+.helpdesk-card small {
+  max-width: 100%;
+}
+.helpdesk-card h3 {
+  font-size: 1.13rem;
+}
+.helpdesk-card p {
+  font-size: 0.955rem;
+  line-height: 1.4;
+  margin: 5px 0;
+}
+.helpdesk-card small {
+  font-size: 0.86rem;
+}
+.helpdesk-card-end {
+  margin-top: auto;
+  padding-top: 18px;
+  width: 100%;
+}
+.helpdesk-card-end .btn {
+  width: 100%;
+  min-height: 44px;
+  font-size: 0.94rem;
+  padding: 6px;
+  gap: 7px;
+  margin-top: 11px;
+}
+.helpdesk-card-end .btn svg {
+  width: 17px;
+}
+.helpdesk-summary {
+  font-size: 0.82rem;
+  gap: 3px 7px;
+  flex-wrap: wrap;
+  color: #39684d;
+  font-weight: 570;
+}
+.helpdesk-person-title {
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.helpdesk-person-title small {
+  color: var(--green);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.helpdesk-person-title p,
+.helpdesk-form-info {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  margin-top: 4px;
+}
+.helpdesk-form-info {
+  margin: 0 0 19px;
+}
+.helpdesk-methods {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.helpdesk-methods a {
+  border: 1px solid #d6e4d8;
+  background: white;
+  border-radius: 11px;
+  gap: 10px;
+  min-height: 47px;
+  padding: 10px 14px;
+  font-size: 0.94rem;
+  text-decoration: none;
+}
+.helpdesk-methods a:has(small),
+.helpdesk-methods a:only-child {
+  grid-column: 1/-1;
+}
+.helpdesk-methods a span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.helpdesk-methods a svg:last-child {
+  margin-left: auto;
+}
+.helpdesk-methods a:hover {
+  background: #f3f9ef;
+  border-color: #8eb58e;
+  color: var(--green);
+}
+.helpdesk-methods a small {
+  font-size: 0.9rem;
+  margin-top: 1px;
+}
+.helpdesk-draft {
+  margin-top: 22px;
+  border-top: 1px solid var(--helpdesk-edge);
+  padding-top: 18px;
+  display: grid;
+  gap: 11px;
+}
+.helpdesk-draft h3 {
+  font-size: 1.06rem;
+}
+.helpdesk-draft-head {
+  gap: 8px;
+}
+.helpdesk-draft .helpdesk-choice button {
+  padding: 4px 10px;
+  min-height: 30px;
+  font-size: 0.825rem;
+}
+.helpdesk-draft select,
+.helpdesk-draft textarea {
+  font-size: 0.94rem;
+  line-height: 1.5;
+}
+.helpdesk-draft .helpdesk-link {
+  justify-self: start;
+}
+.helpdesk-draft small {
+  line-height: 1.45;
+}
+@media (max-width: 1100px) {
+  .helpdesk-campus-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .helpdesk-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .helpdesk-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 740px) {
+  .helpdesk-hero {
+    padding: 32px 0 49px;
+  }
+  .helpdesk-hero h1 {
+    font-size: clamp(1.9rem, 7.95vw, 2.6rem);
+    margin-top: 8px;
+  }
+  .helpdesk-hero p {
+    margin-top: 10px;
+    font-size: 0.955rem;
+    line-height: 1.52;
+  }
+  .helpdesk-kicker {
+    letter-spacing: 0.1em;
+    font-size: 0.71rem;
+    gap: 7px;
+  }
+  .helpdesk-search {
+    border-radius: 13px;
+    gap: 8px;
+    min-height: 58px;
+    padding: 5px 6px 5px 12px;
+    margin-top: -29px;
+  }
+  .helpdesk-search > svg {
+    width: 18px;
+  }
+  .helpdesk-search > input[type="search"] {
+    font-size: 1rem;
+    min-height: 44px;
+    text-overflow: ellipsis;
+  }
+  .helpdesk-search .btn {
+    padding: 0;
+    width: 44px;
+    min-height: 44px;
+    border-radius: 9px;
+  }
+  .helpdesk-search .btn span {
+    display: none;
+  }
+  .helpdesk-x {
+    width: 28px;
+    height: 28px;
+  }
+  .helpdesk-list {
+    margin-top: 31px;
+  }
+  .helpdesk-heading {
+    gap: 9px;
+    margin-bottom: 13px;
+    justify-content: space-between;
+  }
+  .helpdesk-heading h2,
+  .helpdesk-selected h2 {
+    font-size: 1.5rem;
+  }
+  .helpdesk-heading span {
+    font-size: 0.8rem;
+    padding: 0;
+    border: 0;
+  }
+  .helpdesk-tools {
+    gap: 8px;
+  }
+  .helpdesk-tools .helpdesk-choice {
+    width: 100%;
+    gap: 2px;
+  }
+  .helpdesk-tools .helpdesk-choice button {
+    padding: 4px 7px;
+    font-size: clamp(0.76rem, 3.3vw, 0.9rem);
+    flex: auto;
+  }
+  .helpdesk-check {
+    font-size: 0.85rem;
+    min-height: 36px;
+  }
+  .helpdesk-campus-grid {
+    margin-top: 9px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .helpdesk-campus {
+    padding: 15px;
+    gap: 12px;
+    min-height: 86px;
+    border-radius: 12px;
+  }
+  .helpdesk-tile strong {
+    font-size: 0.98rem;
+  }
+  .helpdesk-tile small {
+    margin-top: 5px;
+  }
+  .helpdesk-emblem {
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+  }
+  .desk-invite,
+  .helpdesk-assist {
+    padding: 18px 16px;
+    align-items: flex-start;
+    gap: 11px;
+  }
+  .desk-invite {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    margin-top: 14px;
+  }
+  .desk-invite-icon {
+    width: 36px;
+    height: 36px;
+  }
+  .desk-invite-icon svg {
+    width: 19px;
+  }
+  .desk-invite p,
+  .helpdesk-assist p {
+    font-size: 0.88rem;
+  }
+  .desk-go {
+    grid-column: 2;
+    margin-left: 0;
+    font-size: 0.9rem;
+  }
+  .helpdesk-assist {
+    margin-top: 25px;
+    flex-direction: column;
+  }
+  .helpdesk-body {
+    padding-bottom: 38px;
+  }
+  .helpdesk-people .helpdesk-tools {
+    padding: 15px 0;
+  }
+  .helpdesk-people .helpdesk-link {
+    font-size: 0.83rem;
+    gap: 5px;
+  }
+  .helpdesk-selected {
+    align-items: flex-start;
+    gap: 9px;
+  }
+  .helpdesk-selected .helpdesk-emblem {
+    display: none;
+  }
+  .helpdesk-selected p,
+  .helpdesk-result {
+    font-size: 0.85rem;
+  }
+  .helpdesk-filters {
+    margin: 17px 0 7px;
+    gap: 9px;
+  }
+  .helpdesk-filters select {
+    font-size: 0.85rem;
+    padding-left: 9px;
+    padding-right: 28px;
+    background-position: right 7px center;
+  }
+  .helpdesk-filters .helpdesk-check {
+    margin-left: 2px;
+  }
+  .helpdesk-result {
+    gap: 6px;
+    min-height: 34px;
+  }
+  .helpdesk-result small {
+    font-size: 0.8rem;
+  }
+  .helpdesk-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .helpdesk-card {
+    border-radius: 13px;
+    padding: 14px 12px 12px;
+    text-align: center;
+    align-items: center;
+  }
+  .helpdesk-card-top {
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 9px;
+  }
+  .helpdesk-card h3 {
+    font-size: 1rem;
+  }
+  .helpdesk-card p {
+    font-size: 0.875rem;
+  }
+  .helpdesk-card small {
+    font-size: 0.79rem;
+  }
+  .helpdesk-card-end {
+    padding-top: 12px;
+  }
+  .helpdesk-summary {
+    justify-content: center;
+    font-size: 0.78rem;
+    gap: 2px 5px;
+  }
+  .helpdesk-card-end .btn {
+    font-size: 0.875rem;
+  }
+  .helpdesk-draft select,
+  .helpdesk-draft textarea {
+    font-size: 1rem;
+  }
+  .helpdesk-methods a {
+    gap: 7px;
+    padding: 10px;
+    font-size: 0.86rem;
+  }
+  .helpdesk-methods a small {
+    font-size: 0.84rem;
+  }
+}
+@media (max-width: 420px) {
+  .helpdesk-methods {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .helpdesk-heading h2 {
+    font-size: 1.31rem;
+  }
+  .helpdesk-filters select {
+    font-size: 0.8rem;
+  }
+  .helpdesk-card {
+    padding-inline: 9px;
+  }
+}
+@media (max-width: 354px) {
+  .helpdesk-heading span {
+    font-size: 0.73rem;
+  }
+  .helpdesk-tools .helpdesk-choice button {
+    padding-inline: 5px;
+  }
+  .helpdesk-people .helpdesk-link {
+    font-size: 0.76rem;
+  }
+  .helpdesk-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

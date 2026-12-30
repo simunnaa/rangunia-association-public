@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091812">
+  <meta name="description" content="A five-kick penalty shootout from Public University Student Association of Rangunia.">
+  <title>Penalty Shootout | Public University Student Association of Rangunia</title>
+  <link rel="stylesheet" href="/football/game.css">
+  <script src="/football/game.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="identity"><span class="brand">Public University<br>Student Association<br>of Rangunia</span></div>
+      <a id="return-link" href="/">Back to website </a>
+    </header>
+    <section class="intro" aria-labelledby="title">
+      <p class="notice" id="maintenance-notice" hidden>Maintenance break <span>Play a round while we update the website.</span></p>
+      <h1 id="title">Penalty Shootout</h1>
+      <p>Five kicks. Can you beat the keeper?</p>
+    </section>
+    <section class="game" aria-label="Penalty shootout game">
+      <div class="scoreboard">
+        <div><span class="stat-label">Goals</span><div id="score" class="score">0<span> / 5</span></div></div>
+        <ol id="attempts" aria-label="Kick results"></ol>
+        <div class="kick"><span class="stat-label">Kick</span><strong id="kick">1 of 5</strong></div>
+      </div>
+      <div class="pitch">
+        <canvas id="pitch" width="960" height="470" aria-label="Football pitch with a goal and goalkeeper"></canvas>
+        <div class="game-message"><span id="message" role="status" aria-live="polite">Pick a target and take your first shot.</span></div>
+      </div>
+      <div class="controls">
+        <fieldset class="aim">
+          <legend>Aim</legend>
+          <div class="aim-row">
+            <button type="button" class="target" data-lane="0" aria-pressed="false">Left</button>
+            <button type="button" class="target" data-lane="1" aria-pressed="true">Center</button>
+            <button type="button" class="target" data-lane="2" aria-pressed="false">Right</button>
+          </div>
+        </fieldset>
+        <div class="timing">
+          <span class="stat-label">Shot timing</span>
+          <div class="meter" aria-hidden="true"><span class="sweet-spot"></span><span id="marker" class="marker"></span></div>
+          <span class="meter-note">Shoot when the marker hits gold</span>
+        </div>
+        <button id="shoot" class="shoot" type="button">Shoot </button>
+      </div>
+    </section>
+    <div class="game-footer">
+      <p class="help"><span class="keyboard-help"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> to aim <span class="divider">·</span> <kbd>Space</kbd> to shoot</span><span class="touch-help">Tap a target, then tap Shoot.</span></p>
+      <button id="restart" class="restart" type="button">Restart</button>
+    </div>
+    <noscript><p>This game needs JavaScript to run.</p></noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "name": "rangunia-association",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "vite build",
+    "start": "node server/start.js",
+    "create-admin": "node scripts/create-admin.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "setup": "node scripts/setup.js",
+    "pretest": "npm run build",
+    "demo": "npm run build && node scripts/demo.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "lucide-react": "^1.31.0",
+    "mongodb": "^7.9.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "jsdom": "^27.4.0",
+    "mongodb-memory-server-core": "^12.1.0",
+    "supertest": "^7.1.4",
+    "vite": "^8.0.1"
+  },
+  "description": "Student and alumni directories, admissions guidance and association management for Rangunia, Bangladesh.",
+  "homepage": "https://rangunia-association.onrender.com/"
+}
